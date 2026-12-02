@@ -1,0 +1,5 @@
+base_url: https://games.bisecthosting.com
+token_env: BISECTHOSTING_TOKEN
+server_id: YOUR_SERVER_IDENTIFIER
+timeout: 30
+retries: 2

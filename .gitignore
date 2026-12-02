@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.venv/
+dist/
+build/
+.env
+private/
+secrets/
+*.local.yaml
+*.local.yml
+*.local.json
+*.pem
+*.key
+*.log
+.token*
