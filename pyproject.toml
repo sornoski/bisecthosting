@@ -4,17 +4,22 @@ build-backend = "hatchling.build"
 
 [project]
 name = "bisecthosting"
-version = "0.1.0"
+version = "0.2.0"
 description = "Unofficial Python client for the BisectHosting Starbase API"
 readme = "README.md"
 requires-python = ">=3.11"
-license = "AGPL-3.0-only"
-license-files = ["LICENSE"]
-authors = [{name = "Sornoski"}]
+license = "LicenseRef-Sornoski-No-Sale-1.0"
+license-files = ["LICENSE", "LICENSE-AGPL-3.0-previous"]
+authors = [{name = "Sornoski", email = "sornoski@gmail.com"}]
 dependencies = ["httpx>=0.27,<1", "PyYAML>=6,<7"]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
   "Operating System :: OS Independent",
 ]
 
@@ -24,10 +29,11 @@ Issues = "https://github.com/sornoski/bisecthosting/issues"
 Documentation = "https://github.com/sornoski/bisecthosting#readme"
 
 [project.optional-dependencies]
-test = ["pytest>=8"]
+test = ["pytest>=8", "openapi-spec-validator>=0.7.2,<1"]
 
 [project.scripts]
 bisecthosting = "bisecthosting.cli:main"
+bisec-server = "bisecthosting.cli:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/bisecthosting"]

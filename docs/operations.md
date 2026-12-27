@@ -2,9 +2,9 @@
 
 Source: https://games.bisecthosting.com/api-docs/openapi.json
 
-Schema SHA256: f180b65005af2d9246857cb0f17ee4710c99992498c54d3cec18186a2ae81bd0
+Schema SHA256: a0db4ac8df0273eb102e49d4ba6122ff923781ef74cb808ddacd6e069bfdde17
 
-| Operation key | Method | Route |
+| Python method / operation key | Method | Route |
 | --- | --- | --- |
 | `accept_organization_invite` | POST | `/api/client/organizations/{organization}/invite/accept` |
 | `activate_custom_theme` | POST | `/api/client/account/themes/{theme}/activate` |
@@ -66,6 +66,7 @@ Schema SHA256: f180b65005af2d9246857cb0f17ee4710c99992498c54d3cec18186a2ae81bd0
 | `delete_user_backup` | DELETE | `/api/client/servers/{server}/userbackups/{user_backup}/remove` |
 | `disable_2fa` | POST | `/api/client/account/two-factor/disable` |
 | `disable_client_side_mods` | POST | `/api/client/servers/{server}/client-mods/disable` |
+| `disable_the_environment_stats_add_on` | POST | `/api/client/servers/{server}/statsmod/game-metrics/uninstall` |
 | `disconnect_discord_account` | POST | `/api/client/account/discord/disconnect` |
 | `dismiss_jar_prompt` | POST | `/api/client/servers/{server}/startup/dismiss-jar-prompt` |
 | `dispatch_command` | POST | `/api/client/fleets/{fleet}/servers/command` |
@@ -77,6 +78,7 @@ Schema SHA256: f180b65005af2d9246857cb0f17ee4710c99992498c54d3cec18186a2ae81bd0
 | `download_trash_files` | POST | `/api/client/servers/{server}/files/download-trash` |
 | `download_user_backup` | POST | `/api/client/servers/{server}/userbackups/{user_backup}/download` |
 | `enable_2fa` | POST | `/api/client/account/two-factor` |
+| `enable_the_environment_stats_add_on` | POST | `/api/client/servers/{server}/statsmod/game-metrics/install` |
 | `execute_schedule` | POST | `/api/client/servers/{server}/schedules/{schedule}/execute` |
 | `fix_region_files` | PUT | `/api/client/servers/{server}/files/region-fixer` |
 | `fleet_details` | GET | `/api/client/fleets/{fleet}` |
