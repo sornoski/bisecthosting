@@ -21,6 +21,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: refs/heads/main
+          persist-credentials: false
+      - name: Verify the dispatched commit
+        run: python3 -c "import os,subprocess; actual=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(); expected=os.environ['GITHUB_SHA']; assert actual==expected, 'Main changed after dispatch; refuse publication'"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.15'
