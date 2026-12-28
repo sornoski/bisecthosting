@@ -1,4 +1,6 @@
-"""Starbase HTTP operations and server helpers. Author: Sornoski."""
+"""Starbase HTTP operations and server helpers. Author: Sornoski. Version: 0.2.0.
+Contact: sornoski@gmail.com. License: LicenseRef-Sornoski-No-Sale-1.0.
+"""
 
 from __future__ import annotations
 
@@ -11,6 +13,7 @@ import httpx
 
 from .config import Config
 from .operations import OPERATIONS
+from .generated import OperationsMixin
 
 
 class APIError(RuntimeError):
@@ -33,13 +36,13 @@ def segment(value: str) -> str:
     return quote(str(value), safe="")
 
 
-class Client:
+class Client(OperationsMixin):
     def __init__(self, config: Config, *, transport: httpx.BaseTransport | None = None):
         self.config = config
         self._http = httpx.Client(base_url=config.base_url.rstrip("/"), timeout=config.timeout,
-                                  follow_redirects=False, transport=transport,
+                                  follow_redirects=False, transport=transport, trust_env=False,
                                   headers={"Authorization": f"Bearer {config.token}", "Accept": "application/json",
-                                           "User-Agent": "bisecthosting-python/0.1.0"})
+                                           "User-Agent": "bisecthosting-python/0.2.0"})
 
     @classmethod
     def from_config(cls, path, **kwargs):

@@ -77,7 +77,7 @@ def test_unsafe_routes_rejected(path):
 
 
 def test_catalog_operation_path_parameters():
-    assert len(OPERATIONS) == 239
+    assert len(OPERATIONS) == 241
     def handler(request):
         assert request.url.path == "/api/client/servers/example/resources"
         return httpx.Response(200, json={"ok": True})

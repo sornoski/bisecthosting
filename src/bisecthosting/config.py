@@ -1,4 +1,6 @@
-"""External credential loading. Author: Sornoski."""
+"""External credential loading. Author: Sornoski. Version: 0.2.0.
+Contact: sornoski@gmail.com. License: LicenseRef-Sornoski-No-Sale-1.0.
+"""
 
 from __future__ import annotations
 
